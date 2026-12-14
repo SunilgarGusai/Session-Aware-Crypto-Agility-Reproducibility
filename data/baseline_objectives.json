@@ -1,0 +1,8048 @@
+[
+  {
+    "name": "hidden_approval",
+    "E": 6,
+    "B": 11355,
+    "T": 2,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 24,
+    "values": [
+      28,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 11,
+    "plain": 19
+  },
+  {
+    "name": "hidden_approval",
+    "E": 6,
+    "B": 11355,
+    "T": 2,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 24,
+    "values": [
+      28,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 11,
+    "plain": 19
+  },
+  {
+    "name": "hidden_approval",
+    "E": 6,
+    "B": 11355,
+    "T": 2,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 24,
+    "values": [
+      0,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 3,
+    "plain": 3
+  },
+  {
+    "name": "hidden_approval",
+    "E": 6,
+    "B": 11355,
+    "T": 2,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 24,
+    "values": [
+      0,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 3,
+    "plain": 3
+  },
+  {
+    "name": "hidden_approval",
+    "E": 6,
+    "B": 11355,
+    "T": 2,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 24,
+    "values": [
+      0,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 3,
+    "plain": 3
+  },
+  {
+    "name": "hidden_approval",
+    "E": 6,
+    "B": 11355,
+    "T": 2,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 24,
+    "values": [
+      0,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 3,
+    "plain": 3
+  },
+  {
+    "name": "hidden_approval",
+    "E": 6,
+    "B": 21710,
+    "T": 2,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 24,
+    "values": [
+      28,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 13,
+    "plain": 25
+  },
+  {
+    "name": "hidden_approval",
+    "E": 6,
+    "B": 21710,
+    "T": 2,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 24,
+    "values": [
+      28,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 13,
+    "plain": 25
+  },
+  {
+    "name": "hidden_approval",
+    "E": 6,
+    "B": 21710,
+    "T": 2,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 24,
+    "values": [
+      28,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 16,
+    "plain": 30
+  },
+  {
+    "name": "hidden_approval",
+    "E": 6,
+    "B": 21710,
+    "T": 2,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 24,
+    "values": [
+      28,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 16,
+    "plain": 30
+  },
+  {
+    "name": "hidden_approval",
+    "E": 6,
+    "B": 21710,
+    "T": 2,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 24,
+    "values": [
+      14,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 7,
+    "plain": 10
+  },
+  {
+    "name": "hidden_approval",
+    "E": 6,
+    "B": 21710,
+    "T": 2,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 24,
+    "values": [
+      14,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 7,
+    "plain": 10
+  },
+  {
+    "name": "hidden_approval",
+    "E": 8,
+    "B": 11355,
+    "T": 2,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 24,
+    "values": [
+      28,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 11,
+    "plain": 19
+  },
+  {
+    "name": "hidden_approval",
+    "E": 8,
+    "B": 11355,
+    "T": 2,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 24,
+    "values": [
+      28,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 11,
+    "plain": 19
+  },
+  {
+    "name": "hidden_approval",
+    "E": 8,
+    "B": 11355,
+    "T": 2,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 24,
+    "values": [
+      0,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 3,
+    "plain": 3
+  },
+  {
+    "name": "hidden_approval",
+    "E": 8,
+    "B": 11355,
+    "T": 2,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 24,
+    "values": [
+      0,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 3,
+    "plain": 3
+  },
+  {
+    "name": "hidden_approval",
+    "E": 8,
+    "B": 11355,
+    "T": 2,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 24,
+    "values": [
+      0,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 3,
+    "plain": 3
+  },
+  {
+    "name": "hidden_approval",
+    "E": 8,
+    "B": 11355,
+    "T": 2,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 24,
+    "values": [
+      0,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 3,
+    "plain": 3
+  },
+  {
+    "name": "hidden_approval",
+    "E": 8,
+    "B": 21710,
+    "T": 2,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 24,
+    "values": [
+      28,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 19,
+    "plain": 35
+  },
+  {
+    "name": "hidden_approval",
+    "E": 8,
+    "B": 21710,
+    "T": 2,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 24,
+    "values": [
+      28,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 19,
+    "plain": 35
+  },
+  {
+    "name": "hidden_approval",
+    "E": 8,
+    "B": 21710,
+    "T": 2,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 24,
+    "values": [
+      28,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 16,
+    "plain": 30
+  },
+  {
+    "name": "hidden_approval",
+    "E": 8,
+    "B": 21710,
+    "T": 2,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 24,
+    "values": [
+      28,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 16,
+    "plain": 30
+  },
+  {
+    "name": "hidden_approval",
+    "E": 8,
+    "B": 21710,
+    "T": 2,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 24,
+    "values": [
+      14,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 7,
+    "plain": 10
+  },
+  {
+    "name": "hidden_approval",
+    "E": 8,
+    "B": 21710,
+    "T": 2,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 24,
+    "values": [
+      14,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 7,
+    "plain": 10
+  },
+  {
+    "name": "random_00",
+    "E": 14,
+    "B": 19266,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 216,
+    "plain": 216
+  },
+  {
+    "name": "random_00",
+    "E": 14,
+    "B": 19266,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 228,
+    "plain": 228
+  },
+  {
+    "name": "random_00",
+    "E": 14,
+    "B": 19266,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      136,
+      136,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 48,
+    "plain": 47
+  },
+  {
+    "name": "random_00",
+    "E": 14,
+    "B": 19266,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      136,
+      136,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 64,
+    "plain": 57
+  },
+  {
+    "name": "random_00",
+    "E": 14,
+    "B": 19266,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 12,
+    "plain": 12
+  },
+  {
+    "name": "random_00",
+    "E": 14,
+    "B": 19266,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 12,
+    "plain": 12
+  },
+  {
+    "name": "random_00",
+    "E": 14,
+    "B": 32443,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 300,
+    "plain": 300
+  },
+  {
+    "name": "random_00",
+    "E": 14,
+    "B": 32443,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 316,
+    "plain": 316
+  },
+  {
+    "name": "random_00",
+    "E": 14,
+    "B": 32443,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      207,
+      207,
+      207,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 310,
+    "plain": 302
+  },
+  {
+    "name": "random_00",
+    "E": 14,
+    "B": 32443,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      207,
+      207,
+      207,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 401,
+    "plain": 380
+  },
+  {
+    "name": "random_00",
+    "E": 14,
+    "B": 32443,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      170,
+      170,
+      170,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 166,
+    "plain": 164
+  },
+  {
+    "name": "random_00",
+    "E": 14,
+    "B": 32443,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      178,
+      178,
+      178,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 239,
+    "plain": 233
+  },
+  {
+    "name": "random_00",
+    "E": 17,
+    "B": 19266,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 216,
+    "plain": 216
+  },
+  {
+    "name": "random_00",
+    "E": 17,
+    "B": 19266,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 228,
+    "plain": 228
+  },
+  {
+    "name": "random_00",
+    "E": 17,
+    "B": 19266,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      136,
+      136,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 48,
+    "plain": 47
+  },
+  {
+    "name": "random_00",
+    "E": 17,
+    "B": 19266,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      136,
+      136,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 64,
+    "plain": 57
+  },
+  {
+    "name": "random_00",
+    "E": 17,
+    "B": 19266,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 12,
+    "plain": 12
+  },
+  {
+    "name": "random_00",
+    "E": 17,
+    "B": 19266,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 12,
+    "plain": 12
+  },
+  {
+    "name": "random_00",
+    "E": 17,
+    "B": 32443,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 356,
+    "plain": 356
+  },
+  {
+    "name": "random_00",
+    "E": 17,
+    "B": 32443,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 372,
+    "plain": 372
+  },
+  {
+    "name": "random_00",
+    "E": 17,
+    "B": 32443,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      207,
+      207,
+      207,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 313,
+    "plain": 306
+  },
+  {
+    "name": "random_00",
+    "E": 17,
+    "B": 32443,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      207,
+      207,
+      207,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 411,
+    "plain": 391
+  },
+  {
+    "name": "random_00",
+    "E": 17,
+    "B": 32443,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      170,
+      170,
+      170,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 166,
+    "plain": 164
+  },
+  {
+    "name": "random_00",
+    "E": 17,
+    "B": 32443,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      178,
+      178,
+      178,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 239,
+    "plain": 233
+  },
+  {
+    "name": "random_01",
+    "E": 14,
+    "B": 21866,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1186,
+    "plain": 1218
+  },
+  {
+    "name": "random_01",
+    "E": 14,
+    "B": 21866,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1236,
+    "plain": 1264
+  },
+  {
+    "name": "random_01",
+    "E": 14,
+    "B": 21866,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      328,
+      328,
+      328,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 122,
+    "plain": 116
+  },
+  {
+    "name": "random_01",
+    "E": 14,
+    "B": 21866,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      332,
+      332,
+      332,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 167,
+    "plain": 159
+  },
+  {
+    "name": "random_01",
+    "E": 14,
+    "B": 21866,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 23,
+    "plain": 23
+  },
+  {
+    "name": "random_01",
+    "E": 14,
+    "B": 21866,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 23,
+    "plain": 23
+  },
+  {
+    "name": "random_01",
+    "E": 14,
+    "B": 48220,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1821,
+    "plain": 1909
+  },
+  {
+    "name": "random_01",
+    "E": 14,
+    "B": 48220,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 2029,
+    "plain": 2072
+  },
+  {
+    "name": "random_01",
+    "E": 14,
+    "B": 48220,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 2175,
+    "plain": 2299
+  },
+  {
+    "name": "random_01",
+    "E": 14,
+    "B": 48220,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 2902,
+    "plain": 2956
+  },
+  {
+    "name": "random_01",
+    "E": 14,
+    "B": 48220,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 2062,
+    "plain": 2176
+  },
+  {
+    "name": "random_01",
+    "E": 14,
+    "B": 48220,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 2775,
+    "plain": 2825
+  },
+  {
+    "name": "random_01",
+    "E": 23,
+    "B": 21866,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1186,
+    "plain": 1218
+  },
+  {
+    "name": "random_01",
+    "E": 23,
+    "B": 21866,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1236,
+    "plain": 1264
+  },
+  {
+    "name": "random_01",
+    "E": 23,
+    "B": 21866,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      328,
+      328,
+      328,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 122,
+    "plain": 116
+  },
+  {
+    "name": "random_01",
+    "E": 23,
+    "B": 21866,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      332,
+      332,
+      332,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 167,
+    "plain": 159
+  },
+  {
+    "name": "random_01",
+    "E": 23,
+    "B": 21866,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 23,
+    "plain": 23
+  },
+  {
+    "name": "random_01",
+    "E": 23,
+    "B": 21866,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 23,
+    "plain": 23
+  },
+  {
+    "name": "random_01",
+    "E": 23,
+    "B": 48220,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 2482,
+    "plain": 2626
+  },
+  {
+    "name": "random_01",
+    "E": 23,
+    "B": 48220,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 2896,
+    "plain": 2908
+  },
+  {
+    "name": "random_01",
+    "E": 23,
+    "B": 48220,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 2951,
+    "plain": 3129
+  },
+  {
+    "name": "random_01",
+    "E": 23,
+    "B": 48220,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 4068,
+    "plain": 4098
+  },
+  {
+    "name": "random_01",
+    "E": 23,
+    "B": 48220,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 2387,
+    "plain": 2525
+  },
+  {
+    "name": "random_01",
+    "E": 23,
+    "B": 48220,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 3317,
+    "plain": 3383
+  },
+  {
+    "name": "random_02",
+    "E": 13,
+    "B": 26710,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 240,
+    "plain": 240
+  },
+  {
+    "name": "random_02",
+    "E": 13,
+    "B": 26710,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 252,
+    "plain": 252
+  },
+  {
+    "name": "random_02",
+    "E": 13,
+    "B": 26710,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 63,
+    "plain": 63
+  },
+  {
+    "name": "random_02",
+    "E": 13,
+    "B": 26710,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 81,
+    "plain": 81
+  },
+  {
+    "name": "random_02",
+    "E": 13,
+    "B": 26710,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      168,
+      168,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 40,
+    "plain": 38
+  },
+  {
+    "name": "random_02",
+    "E": 13,
+    "B": 26710,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      168,
+      168,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 50,
+    "plain": 48
+  },
+  {
+    "name": "random_02",
+    "E": 13,
+    "B": 37065,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 264,
+    "plain": 264
+  },
+  {
+    "name": "random_02",
+    "E": 13,
+    "B": 37065,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 280,
+    "plain": 280
+  },
+  {
+    "name": "random_02",
+    "E": 13,
+    "B": 37065,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      252,
+      252,
+      252,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 184,
+    "plain": 176
+  },
+  {
+    "name": "random_02",
+    "E": 13,
+    "B": 37065,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      252,
+      252,
+      252,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 238,
+    "plain": 233
+  },
+  {
+    "name": "random_02",
+    "E": 13,
+    "B": 37065,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      208,
+      208,
+      208,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 125,
+    "plain": 124
+  },
+  {
+    "name": "random_02",
+    "E": 13,
+    "B": 37065,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      208,
+      208,
+      208,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 170,
+    "plain": 169
+  },
+  {
+    "name": "random_02",
+    "E": 18,
+    "B": 26710,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 254,
+    "plain": 254
+  },
+  {
+    "name": "random_02",
+    "E": 18,
+    "B": 26710,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 266,
+    "plain": 266
+  },
+  {
+    "name": "random_02",
+    "E": 18,
+    "B": 26710,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 63,
+    "plain": 63
+  },
+  {
+    "name": "random_02",
+    "E": 18,
+    "B": 26710,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 81,
+    "plain": 81
+  },
+  {
+    "name": "random_02",
+    "E": 18,
+    "B": 26710,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      168,
+      168,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 40,
+    "plain": 38
+  },
+  {
+    "name": "random_02",
+    "E": 18,
+    "B": 26710,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      168,
+      168,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 50,
+    "plain": 48
+  },
+  {
+    "name": "random_02",
+    "E": 18,
+    "B": 37065,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 332,
+    "plain": 332
+  },
+  {
+    "name": "random_02",
+    "E": 18,
+    "B": 37065,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 344,
+    "plain": 344
+  },
+  {
+    "name": "random_02",
+    "E": 18,
+    "B": 37065,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      252,
+      252,
+      252,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 190,
+    "plain": 182
+  },
+  {
+    "name": "random_02",
+    "E": 18,
+    "B": 37065,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      252,
+      252,
+      252,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 250,
+    "plain": 245
+  },
+  {
+    "name": "random_02",
+    "E": 18,
+    "B": 37065,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      208,
+      208,
+      208,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 125,
+    "plain": 124
+  },
+  {
+    "name": "random_02",
+    "E": 18,
+    "B": 37065,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      208,
+      208,
+      208,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 176,
+    "plain": 175
+  },
+  {
+    "name": "random_03",
+    "E": 11,
+    "B": 16466,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      482,
+      482,
+      482,
+      480,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 355,
+    "plain": 355
+  },
+  {
+    "name": "random_03",
+    "E": 11,
+    "B": 16466,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      511,
+      511,
+      511,
+      480,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 371,
+    "plain": 371
+  },
+  {
+    "name": "random_03",
+    "E": 11,
+    "B": 16466,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 21,
+    "plain": 21
+  },
+  {
+    "name": "random_03",
+    "E": 11,
+    "B": 16466,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 21,
+    "plain": 21
+  },
+  {
+    "name": "random_03",
+    "E": 11,
+    "B": 16466,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      132,
+      null,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 19,
+    "plain": 17
+  },
+  {
+    "name": "random_03",
+    "E": 11,
+    "B": 16466,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      132,
+      null,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 19,
+    "plain": 17
+  },
+  {
+    "name": "random_03",
+    "E": 11,
+    "B": 34354,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      544,
+      544,
+      544,
+      544,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 594,
+    "plain": 625
+  },
+  {
+    "name": "random_03",
+    "E": 11,
+    "B": 34354,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      560,
+      560,
+      560,
+      560,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 655,
+    "plain": 657
+  },
+  {
+    "name": "random_03",
+    "E": 11,
+    "B": 34354,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      482,
+      482,
+      482,
+      482,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 478,
+    "plain": 486
+  },
+  {
+    "name": "random_03",
+    "E": 11,
+    "B": 34354,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      511,
+      511,
+      511,
+      485,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 646,
+    "plain": 649
+  },
+  {
+    "name": "random_03",
+    "E": 11,
+    "B": 34354,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      480,
+      480,
+      480,
+      480,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 357,
+    "plain": 361
+  },
+  {
+    "name": "random_03",
+    "E": 11,
+    "B": 34354,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      480,
+      480,
+      480,
+      480,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 488,
+    "plain": 488
+  },
+  {
+    "name": "random_03",
+    "E": 21,
+    "B": 16466,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 731,
+    "plain": 732
+  },
+  {
+    "name": "random_03",
+    "E": 21,
+    "B": 16466,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 740,
+    "plain": 741
+  },
+  {
+    "name": "random_03",
+    "E": 21,
+    "B": 16466,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 21,
+    "plain": 21
+  },
+  {
+    "name": "random_03",
+    "E": 21,
+    "B": 16466,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 21,
+    "plain": 21
+  },
+  {
+    "name": "random_03",
+    "E": 21,
+    "B": 16466,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      132,
+      null,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 19,
+    "plain": 17
+  },
+  {
+    "name": "random_03",
+    "E": 21,
+    "B": 16466,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      132,
+      null,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 19,
+    "plain": 17
+  },
+  {
+    "name": "random_03",
+    "E": 21,
+    "B": 34354,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1551,
+    "plain": 1582
+  },
+  {
+    "name": "random_03",
+    "E": 21,
+    "B": 34354,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1615,
+    "plain": 1633
+  },
+  {
+    "name": "random_03",
+    "E": 21,
+    "B": 34354,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1232,
+    "plain": 1236
+  },
+  {
+    "name": "random_03",
+    "E": 21,
+    "B": 34354,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1630,
+    "plain": 1633
+  },
+  {
+    "name": "random_03",
+    "E": 21,
+    "B": 34354,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      500,
+      500,
+      500,
+      500,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 620,
+    "plain": 623
+  },
+  {
+    "name": "random_03",
+    "E": 21,
+    "B": 34354,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      500,
+      500,
+      500,
+      500,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 895,
+    "plain": 887
+  },
+  {
+    "name": "random_04",
+    "E": 16,
+    "B": 26710,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 272,
+    "plain": 272
+  },
+  {
+    "name": "random_04",
+    "E": 16,
+    "B": 26710,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 292,
+    "plain": 292
+  },
+  {
+    "name": "random_04",
+    "E": 16,
+    "B": 26710,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 75,
+    "plain": 75
+  },
+  {
+    "name": "random_04",
+    "E": 16,
+    "B": 26710,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 99,
+    "plain": 99
+  },
+  {
+    "name": "random_04",
+    "E": 16,
+    "B": 26710,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      168,
+      168,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 44,
+    "plain": 42
+  },
+  {
+    "name": "random_04",
+    "E": 16,
+    "B": 26710,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      168,
+      168,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 58,
+    "plain": 56
+  },
+  {
+    "name": "random_04",
+    "E": 16,
+    "B": 37065,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 288,
+    "plain": 288
+  },
+  {
+    "name": "random_04",
+    "E": 16,
+    "B": 37065,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 312,
+    "plain": 312
+  },
+  {
+    "name": "random_04",
+    "E": 16,
+    "B": 37065,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      252,
+      252,
+      252,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 223,
+    "plain": 215
+  },
+  {
+    "name": "random_04",
+    "E": 16,
+    "B": 37065,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      252,
+      252,
+      252,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 292,
+    "plain": 287
+  },
+  {
+    "name": "random_04",
+    "E": 16,
+    "B": 37065,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      208,
+      208,
+      208,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 149,
+    "plain": 148
+  },
+  {
+    "name": "random_04",
+    "E": 16,
+    "B": 37065,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      208,
+      208,
+      208,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 209,
+    "plain": 208
+  },
+  {
+    "name": "random_04",
+    "E": 20,
+    "B": 26710,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 288,
+    "plain": 288
+  },
+  {
+    "name": "random_04",
+    "E": 20,
+    "B": 26710,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 312,
+    "plain": 312
+  },
+  {
+    "name": "random_04",
+    "E": 20,
+    "B": 26710,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 75,
+    "plain": 75
+  },
+  {
+    "name": "random_04",
+    "E": 20,
+    "B": 26710,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 99,
+    "plain": 99
+  },
+  {
+    "name": "random_04",
+    "E": 20,
+    "B": 26710,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      168,
+      168,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 44,
+    "plain": 42
+  },
+  {
+    "name": "random_04",
+    "E": 20,
+    "B": 26710,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      168,
+      168,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 58,
+    "plain": 56
+  },
+  {
+    "name": "random_04",
+    "E": 20,
+    "B": 37065,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 356,
+    "plain": 356
+  },
+  {
+    "name": "random_04",
+    "E": 20,
+    "B": 37065,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 384,
+    "plain": 384
+  },
+  {
+    "name": "random_04",
+    "E": 20,
+    "B": 37065,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      252,
+      252,
+      252,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 241,
+    "plain": 233
+  },
+  {
+    "name": "random_04",
+    "E": 20,
+    "B": 37065,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      252,
+      252,
+      252,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 322,
+    "plain": 317
+  },
+  {
+    "name": "random_04",
+    "E": 20,
+    "B": 37065,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      208,
+      208,
+      208,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 152,
+    "plain": 151
+  },
+  {
+    "name": "random_04",
+    "E": 20,
+    "B": 37065,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      208,
+      208,
+      208,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 221,
+    "plain": 220
+  },
+  {
+    "name": "random_05",
+    "E": 20,
+    "B": 25888,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      603,
+      603,
+      603,
+      603,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 609,
+    "plain": 623
+  },
+  {
+    "name": "random_05",
+    "E": 20,
+    "B": 25888,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      631,
+      631,
+      631,
+      631,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 725,
+    "plain": 674
+  },
+  {
+    "name": "random_05",
+    "E": 20,
+    "B": 25888,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      328,
+      328,
+      328,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 83,
+    "plain": 81
+  },
+  {
+    "name": "random_05",
+    "E": 20,
+    "B": 25888,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      330,
+      330,
+      330,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 119,
+    "plain": 117
+  },
+  {
+    "name": "random_05",
+    "E": 20,
+    "B": 25888,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_05",
+    "E": 20,
+    "B": 25888,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_05",
+    "E": 20,
+    "B": 49420,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1380,
+    "plain": 1380
+  },
+  {
+    "name": "random_05",
+    "E": 20,
+    "B": 49420,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1420,
+    "plain": 1420
+  },
+  {
+    "name": "random_05",
+    "E": 20,
+    "B": 49420,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1625,
+    "plain": 1625
+  },
+  {
+    "name": "random_05",
+    "E": 20,
+    "B": 49420,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1955,
+    "plain": 1955
+  },
+  {
+    "name": "random_05",
+    "E": 20,
+    "B": 49420,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      636,
+      636,
+      636,
+      636,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 1223,
+    "plain": 1163
+  },
+  {
+    "name": "random_05",
+    "E": 20,
+    "B": 49420,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      636,
+      636,
+      636,
+      636,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 1563,
+    "plain": 1456
+  },
+  {
+    "name": "random_05",
+    "E": 29,
+    "B": 25888,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      608,
+      608,
+      608,
+      608,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 617,
+    "plain": 631
+  },
+  {
+    "name": "random_05",
+    "E": 29,
+    "B": 25888,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 808,
+    "plain": 808
+  },
+  {
+    "name": "random_05",
+    "E": 29,
+    "B": 25888,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      328,
+      328,
+      328,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 83,
+    "plain": 81
+  },
+  {
+    "name": "random_05",
+    "E": 29,
+    "B": 25888,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      330,
+      330,
+      330,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 119,
+    "plain": 117
+  },
+  {
+    "name": "random_05",
+    "E": 29,
+    "B": 25888,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_05",
+    "E": 29,
+    "B": 25888,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_05",
+    "E": 29,
+    "B": 49420,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1800,
+    "plain": 1800
+  },
+  {
+    "name": "random_05",
+    "E": 29,
+    "B": 49420,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1825,
+    "plain": 1825
+  },
+  {
+    "name": "random_05",
+    "E": 29,
+    "B": 49420,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1995,
+    "plain": 1989
+  },
+  {
+    "name": "random_05",
+    "E": 29,
+    "B": 49420,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 2355,
+    "plain": 2349
+  },
+  {
+    "name": "random_05",
+    "E": 29,
+    "B": 49420,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1476,
+    "plain": 1463
+  },
+  {
+    "name": "random_05",
+    "E": 29,
+    "B": 49420,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1826,
+    "plain": 1814
+  },
+  {
+    "name": "random_06",
+    "E": 14,
+    "B": 17466,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      180,
+      180,
+      180,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 164,
+    "plain": 165
+  },
+  {
+    "name": "random_06",
+    "E": 14,
+    "B": 17466,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 180,
+    "plain": 180
+  },
+  {
+    "name": "random_06",
+    "E": 14,
+    "B": 17466,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 20,
+    "plain": 20
+  },
+  {
+    "name": "random_06",
+    "E": 14,
+    "B": 17466,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 20,
+    "plain": 20
+  },
+  {
+    "name": "random_06",
+    "E": 14,
+    "B": 17466,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_06",
+    "E": 14,
+    "B": 17466,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_06",
+    "E": 14,
+    "B": 31665,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      198,
+      198,
+      198,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 284,
+    "plain": 312
+  },
+  {
+    "name": "random_06",
+    "E": 14,
+    "B": 31665,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 398,
+    "plain": 404
+  },
+  {
+    "name": "random_06",
+    "E": 14,
+    "B": 31665,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      189,
+      189,
+      189,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 281,
+    "plain": 289
+  },
+  {
+    "name": "random_06",
+    "E": 14,
+    "B": 31665,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      207,
+      207,
+      207,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 406,
+    "plain": 394
+  },
+  {
+    "name": "random_06",
+    "E": 14,
+    "B": 31665,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      164,
+      164,
+      164,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 197,
+    "plain": 201
+  },
+  {
+    "name": "random_06",
+    "E": 14,
+    "B": 31665,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      178,
+      178,
+      178,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 294,
+    "plain": 291
+  },
+  {
+    "name": "random_06",
+    "E": 18,
+    "B": 17466,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 219,
+    "plain": 219
+  },
+  {
+    "name": "random_06",
+    "E": 18,
+    "B": 17466,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 234,
+    "plain": 234
+  },
+  {
+    "name": "random_06",
+    "E": 18,
+    "B": 17466,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 20,
+    "plain": 20
+  },
+  {
+    "name": "random_06",
+    "E": 18,
+    "B": 17466,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 20,
+    "plain": 20
+  },
+  {
+    "name": "random_06",
+    "E": 18,
+    "B": 17466,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_06",
+    "E": 18,
+    "B": 17466,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_06",
+    "E": 18,
+    "B": 31665,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 405,
+    "plain": 427
+  },
+  {
+    "name": "random_06",
+    "E": 18,
+    "B": 31665,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 470,
+    "plain": 476
+  },
+  {
+    "name": "random_06",
+    "E": 18,
+    "B": 31665,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 404,
+    "plain": 409
+  },
+  {
+    "name": "random_06",
+    "E": 18,
+    "B": 31665,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 554,
+    "plain": 559
+  },
+  {
+    "name": "random_06",
+    "E": 18,
+    "B": 31665,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      189,
+      189,
+      189,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 219,
+    "plain": 217
+  },
+  {
+    "name": "random_06",
+    "E": 18,
+    "B": 31665,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      189,
+      189,
+      189,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 319,
+    "plain": 310
+  },
+  {
+    "name": "random_07",
+    "E": 13,
+    "B": 25888,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 455,
+    "plain": 455
+  },
+  {
+    "name": "random_07",
+    "E": 13,
+    "B": 25888,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 465,
+    "plain": 465
+  },
+  {
+    "name": "random_07",
+    "E": 13,
+    "B": 25888,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      328,
+      328,
+      328,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 83,
+    "plain": 81
+  },
+  {
+    "name": "random_07",
+    "E": 13,
+    "B": 25888,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      328,
+      328,
+      328,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 107,
+    "plain": 105
+  },
+  {
+    "name": "random_07",
+    "E": 13,
+    "B": 25888,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_07",
+    "E": 13,
+    "B": 25888,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_07",
+    "E": 13,
+    "B": 49420,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 920,
+    "plain": 920
+  },
+  {
+    "name": "random_07",
+    "E": 13,
+    "B": 49420,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 885,
+    "plain": 885
+  },
+  {
+    "name": "random_07",
+    "E": 13,
+    "B": 49420,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1110,
+    "plain": 1110
+  },
+  {
+    "name": "random_07",
+    "E": 13,
+    "B": 49420,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1225,
+    "plain": 1225
+  },
+  {
+    "name": "random_07",
+    "E": 13,
+    "B": 49420,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 879,
+    "plain": 870
+  },
+  {
+    "name": "random_07",
+    "E": 13,
+    "B": 49420,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1024,
+    "plain": 1015
+  },
+  {
+    "name": "random_07",
+    "E": 20,
+    "B": 25888,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 455,
+    "plain": 455
+  },
+  {
+    "name": "random_07",
+    "E": 20,
+    "B": 25888,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 465,
+    "plain": 465
+  },
+  {
+    "name": "random_07",
+    "E": 20,
+    "B": 25888,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      328,
+      328,
+      328,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 83,
+    "plain": 81
+  },
+  {
+    "name": "random_07",
+    "E": 20,
+    "B": 25888,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      328,
+      328,
+      328,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 107,
+    "plain": 105
+  },
+  {
+    "name": "random_07",
+    "E": 20,
+    "B": 25888,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_07",
+    "E": 20,
+    "B": 25888,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_07",
+    "E": 20,
+    "B": 49420,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1180,
+    "plain": 1180
+  },
+  {
+    "name": "random_07",
+    "E": 20,
+    "B": 49420,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1120,
+    "plain": 1120
+  },
+  {
+    "name": "random_07",
+    "E": 20,
+    "B": 49420,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1255,
+    "plain": 1253
+  },
+  {
+    "name": "random_07",
+    "E": 20,
+    "B": 49420,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1375,
+    "plain": 1373
+  },
+  {
+    "name": "random_07",
+    "E": 20,
+    "B": 49420,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 909,
+    "plain": 900
+  },
+  {
+    "name": "random_07",
+    "E": 20,
+    "B": 49420,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1064,
+    "plain": 1055
+  },
+  {
+    "name": "random_08",
+    "E": 12,
+    "B": 18066,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      256,
+      256,
+      256,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 179,
+    "plain": 185
+  },
+  {
+    "name": "random_08",
+    "E": 12,
+    "B": 18066,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      274,
+      274,
+      274,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 219,
+    "plain": 197
+  },
+  {
+    "name": "random_08",
+    "E": 12,
+    "B": 18066,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 20,
+    "plain": 20
+  },
+  {
+    "name": "random_08",
+    "E": 12,
+    "B": 18066,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 20,
+    "plain": 20
+  },
+  {
+    "name": "random_08",
+    "E": 12,
+    "B": 18066,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_08",
+    "E": 12,
+    "B": 18066,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_08",
+    "E": 12,
+    "B": 34065,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 510,
+    "plain": 522
+  },
+  {
+    "name": "random_08",
+    "E": 12,
+    "B": 34065,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 604,
+    "plain": 604
+  },
+  {
+    "name": "random_08",
+    "E": 12,
+    "B": 34065,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      266,
+      266,
+      266,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 460,
+    "plain": 470
+  },
+  {
+    "name": "random_08",
+    "E": 12,
+    "B": 34065,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 724,
+    "plain": 722
+  },
+  {
+    "name": "random_08",
+    "E": 12,
+    "B": 34065,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      228,
+      228,
+      228,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 281,
+    "plain": 282
+  },
+  {
+    "name": "random_08",
+    "E": 12,
+    "B": 34065,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      252,
+      252,
+      252,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 432,
+    "plain": 423
+  },
+  {
+    "name": "random_08",
+    "E": 16,
+    "B": 18066,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      256,
+      256,
+      256,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 179,
+    "plain": 185
+  },
+  {
+    "name": "random_08",
+    "E": 16,
+    "B": 18066,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      274,
+      274,
+      274,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 219,
+    "plain": 197
+  },
+  {
+    "name": "random_08",
+    "E": 16,
+    "B": 18066,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 20,
+    "plain": 20
+  },
+  {
+    "name": "random_08",
+    "E": 16,
+    "B": 18066,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 20,
+    "plain": 20
+  },
+  {
+    "name": "random_08",
+    "E": 16,
+    "B": 18066,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_08",
+    "E": 16,
+    "B": 18066,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_08",
+    "E": 16,
+    "B": 34065,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 716,
+    "plain": 716
+  },
+  {
+    "name": "random_08",
+    "E": 16,
+    "B": 34065,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 744,
+    "plain": 744
+  },
+  {
+    "name": "random_08",
+    "E": 16,
+    "B": 34065,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 623,
+    "plain": 620
+  },
+  {
+    "name": "random_08",
+    "E": 16,
+    "B": 34065,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 809,
+    "plain": 807
+  },
+  {
+    "name": "random_08",
+    "E": 16,
+    "B": 34065,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      236,
+      236,
+      236,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 288,
+    "plain": 288
+  },
+  {
+    "name": "random_08",
+    "E": 16,
+    "B": 34065,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      252,
+      252,
+      252,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 450,
+    "plain": 441
+  },
+  {
+    "name": "random_10",
+    "E": 10,
+    "B": 21066,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 227,
+    "plain": 227
+  },
+  {
+    "name": "random_10",
+    "E": 10,
+    "B": 21066,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 231,
+    "plain": 231
+  },
+  {
+    "name": "random_10",
+    "E": 10,
+    "B": 21066,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      136,
+      136,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 44,
+    "plain": 42
+  },
+  {
+    "name": "random_10",
+    "E": 10,
+    "B": 21066,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      136,
+      136,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 50,
+    "plain": 48
+  },
+  {
+    "name": "random_10",
+    "E": 10,
+    "B": 21066,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_10",
+    "E": 10,
+    "B": 21066,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_10",
+    "E": 10,
+    "B": 35265,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 302,
+    "plain": 306
+  },
+  {
+    "name": "random_10",
+    "E": 10,
+    "B": 35265,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 329,
+    "plain": 331
+  },
+  {
+    "name": "random_10",
+    "E": 10,
+    "B": 35265,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 320,
+    "plain": 318
+  },
+  {
+    "name": "random_10",
+    "E": 10,
+    "B": 35265,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 408,
+    "plain": 405
+  },
+  {
+    "name": "random_10",
+    "E": 10,
+    "B": 35265,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      189,
+      189,
+      189,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 195,
+    "plain": 187
+  },
+  {
+    "name": "random_10",
+    "E": 10,
+    "B": 35265,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      189,
+      189,
+      189,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 247,
+    "plain": 241
+  },
+  {
+    "name": "random_10",
+    "E": 17,
+    "B": 21066,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 239,
+    "plain": 239
+  },
+  {
+    "name": "random_10",
+    "E": 17,
+    "B": 21066,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 246,
+    "plain": 246
+  },
+  {
+    "name": "random_10",
+    "E": 17,
+    "B": 21066,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      136,
+      136,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 44,
+    "plain": 42
+  },
+  {
+    "name": "random_10",
+    "E": 17,
+    "B": 21066,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      136,
+      136,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 50,
+    "plain": 48
+  },
+  {
+    "name": "random_10",
+    "E": 17,
+    "B": 21066,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_10",
+    "E": 17,
+    "B": 21066,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      72,
+      72,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_10",
+    "E": 17,
+    "B": 35265,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 392,
+    "plain": 396
+  },
+  {
+    "name": "random_10",
+    "E": 17,
+    "B": 35265,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 441,
+    "plain": 443
+  },
+  {
+    "name": "random_10",
+    "E": 17,
+    "B": 35265,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 349,
+    "plain": 347
+  },
+  {
+    "name": "random_10",
+    "E": 17,
+    "B": 35265,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      216,
+      216,
+      216,
+      216
+    ],
+    "guarantee": 3,
+    "compressed": 462,
+    "plain": 459
+  },
+  {
+    "name": "random_10",
+    "E": 17,
+    "B": 35265,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 72,
+    "values": [
+      189,
+      189,
+      189,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 207,
+    "plain": 199
+  },
+  {
+    "name": "random_10",
+    "E": 17,
+    "B": 35265,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 72,
+    "values": [
+      189,
+      189,
+      189,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 274,
+    "plain": 268
+  },
+  {
+    "name": "random_11",
+    "E": 14,
+    "B": 24088,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      496,
+      496,
+      480,
+      480,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 417,
+    "plain": 473
+  },
+  {
+    "name": "random_11",
+    "E": 14,
+    "B": 24088,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      532,
+      532,
+      516,
+      516,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 586,
+    "plain": 585
+  },
+  {
+    "name": "random_11",
+    "E": 14,
+    "B": 24088,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      286,
+      286,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 86,
+    "plain": 88
+  },
+  {
+    "name": "random_11",
+    "E": 14,
+    "B": 24088,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      290,
+      290,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 135,
+    "plain": 122
+  },
+  {
+    "name": "random_11",
+    "E": 14,
+    "B": 24088,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      202,
+      202,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 35,
+    "plain": 38
+  },
+  {
+    "name": "random_11",
+    "E": 14,
+    "B": 24088,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      212,
+      212,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 57,
+    "plain": 52
+  },
+  {
+    "name": "random_11",
+    "E": 14,
+    "B": 47620,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      508,
+      508,
+      508,
+      508,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 629,
+    "plain": 685
+  },
+  {
+    "name": "random_11",
+    "E": 14,
+    "B": 47620,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      547,
+      547,
+      547,
+      547,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 833,
+    "plain": 807
+  },
+  {
+    "name": "random_11",
+    "E": 14,
+    "B": 47620,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      508,
+      508,
+      508,
+      508,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 699,
+    "plain": 767
+  },
+  {
+    "name": "random_11",
+    "E": 14,
+    "B": 47620,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      547,
+      547,
+      547,
+      547,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 1174,
+    "plain": 1115
+  },
+  {
+    "name": "random_11",
+    "E": 14,
+    "B": 47620,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      497,
+      497,
+      492,
+      492,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 629,
+    "plain": 697
+  },
+  {
+    "name": "random_11",
+    "E": 14,
+    "B": 47620,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      535,
+      535,
+      535,
+      535,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 1072,
+    "plain": 1035
+  },
+  {
+    "name": "random_11",
+    "E": 18,
+    "B": 24088,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      496,
+      496,
+      480,
+      480,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 425,
+    "plain": 489
+  },
+  {
+    "name": "random_11",
+    "E": 18,
+    "B": 24088,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      532,
+      532,
+      516,
+      516,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 606,
+    "plain": 605
+  },
+  {
+    "name": "random_11",
+    "E": 18,
+    "B": 24088,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      286,
+      286,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 86,
+    "plain": 88
+  },
+  {
+    "name": "random_11",
+    "E": 18,
+    "B": 24088,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      290,
+      290,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 135,
+    "plain": 122
+  },
+  {
+    "name": "random_11",
+    "E": 18,
+    "B": 24088,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      202,
+      202,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 35,
+    "plain": 38
+  },
+  {
+    "name": "random_11",
+    "E": 18,
+    "B": 24088,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      212,
+      212,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 57,
+    "plain": 52
+  },
+  {
+    "name": "random_11",
+    "E": 18,
+    "B": 47620,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 837,
+    "plain": 905
+  },
+  {
+    "name": "random_11",
+    "E": 18,
+    "B": 47620,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1052,
+    "plain": 1108
+  },
+  {
+    "name": "random_11",
+    "E": 18,
+    "B": 47620,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 983,
+    "plain": 1079
+  },
+  {
+    "name": "random_11",
+    "E": 18,
+    "B": 47620,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1503,
+    "plain": 1575
+  },
+  {
+    "name": "random_11",
+    "E": 18,
+    "B": 47620,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      539,
+      539,
+      539,
+      539,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 707,
+    "plain": 785
+  },
+  {
+    "name": "random_11",
+    "E": 18,
+    "B": 47620,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      561,
+      561,
+      561,
+      561,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 1191,
+    "plain": 1149
+  },
+  {
+    "name": "random_12",
+    "E": 12,
+    "B": 23110,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 224,
+    "plain": 224
+  },
+  {
+    "name": "random_12",
+    "E": 12,
+    "B": 23110,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 236,
+    "plain": 236
+  },
+  {
+    "name": "random_12",
+    "E": 12,
+    "B": 23110,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 63,
+    "plain": 63
+  },
+  {
+    "name": "random_12",
+    "E": 12,
+    "B": 23110,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 78,
+    "plain": 78
+  },
+  {
+    "name": "random_12",
+    "E": 12,
+    "B": 23110,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 12,
+    "plain": 12
+  },
+  {
+    "name": "random_12",
+    "E": 12,
+    "B": 23110,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 12,
+    "plain": 12
+  },
+  {
+    "name": "random_12",
+    "E": 12,
+    "B": 33465,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 240,
+    "plain": 240
+  },
+  {
+    "name": "random_12",
+    "E": 12,
+    "B": 33465,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 252,
+    "plain": 252
+  },
+  {
+    "name": "random_12",
+    "E": 12,
+    "B": 33465,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      252,
+      252,
+      252,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 172,
+    "plain": 164
+  },
+  {
+    "name": "random_12",
+    "E": 12,
+    "B": 33465,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      252,
+      252,
+      252,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 224,
+    "plain": 215
+  },
+  {
+    "name": "random_12",
+    "E": 12,
+    "B": 33465,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      208,
+      208,
+      208,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 119,
+    "plain": 118
+  },
+  {
+    "name": "random_12",
+    "E": 12,
+    "B": 33465,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      208,
+      208,
+      208,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 158,
+    "plain": 157
+  },
+  {
+    "name": "random_12",
+    "E": 17,
+    "B": 23110,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 240,
+    "plain": 240
+  },
+  {
+    "name": "random_12",
+    "E": 17,
+    "B": 23110,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 252,
+    "plain": 252
+  },
+  {
+    "name": "random_12",
+    "E": 17,
+    "B": 23110,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 63,
+    "plain": 63
+  },
+  {
+    "name": "random_12",
+    "E": 17,
+    "B": 23110,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 78,
+    "plain": 78
+  },
+  {
+    "name": "random_12",
+    "E": 17,
+    "B": 23110,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 12,
+    "plain": 12
+  },
+  {
+    "name": "random_12",
+    "E": 17,
+    "B": 23110,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 12,
+    "plain": 12
+  },
+  {
+    "name": "random_12",
+    "E": 17,
+    "B": 33465,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 288,
+    "plain": 288
+  },
+  {
+    "name": "random_12",
+    "E": 17,
+    "B": 33465,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 300,
+    "plain": 300
+  },
+  {
+    "name": "random_12",
+    "E": 17,
+    "B": 33465,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      267,
+      267,
+      267,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 196,
+    "plain": 188
+  },
+  {
+    "name": "random_12",
+    "E": 17,
+    "B": 33465,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      267,
+      267,
+      267,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 256,
+    "plain": 245
+  },
+  {
+    "name": "random_12",
+    "E": 17,
+    "B": 33465,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      208,
+      208,
+      208,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 119,
+    "plain": 118
+  },
+  {
+    "name": "random_12",
+    "E": 17,
+    "B": 33465,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      208,
+      208,
+      208,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 164,
+    "plain": 163
+  },
+  {
+    "name": "random_13",
+    "E": 15,
+    "B": 18266,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      608,
+      608,
+      608,
+      608,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 428,
+    "plain": 448
+  },
+  {
+    "name": "random_13",
+    "E": 15,
+    "B": 18266,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 550,
+    "plain": 550
+  },
+  {
+    "name": "random_13",
+    "E": 15,
+    "B": 18266,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_13",
+    "E": 15,
+    "B": 18266,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_13",
+    "E": 15,
+    "B": 18266,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_13",
+    "E": 15,
+    "B": 18266,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_13",
+    "E": 15,
+    "B": 41198,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      608,
+      608,
+      608,
+      608,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 616,
+    "plain": 642
+  },
+  {
+    "name": "random_13",
+    "E": 15,
+    "B": 41198,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 783,
+    "plain": 783
+  },
+  {
+    "name": "random_13",
+    "E": 15,
+    "B": 41198,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      608,
+      608,
+      608,
+      608,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 763,
+    "plain": 801
+  },
+  {
+    "name": "random_13",
+    "E": 15,
+    "B": 41198,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1167,
+    "plain": 1167
+  },
+  {
+    "name": "random_13",
+    "E": 15,
+    "B": 41198,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      592,
+      592,
+      592,
+      592,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 659,
+    "plain": 692
+  },
+  {
+    "name": "random_13",
+    "E": 15,
+    "B": 41198,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      624,
+      624,
+      624,
+      624,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 942,
+    "plain": 904
+  },
+  {
+    "name": "random_13",
+    "E": 22,
+    "B": 18266,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      608,
+      608,
+      608,
+      608,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 428,
+    "plain": 448
+  },
+  {
+    "name": "random_13",
+    "E": 22,
+    "B": 18266,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 550,
+    "plain": 550
+  },
+  {
+    "name": "random_13",
+    "E": 22,
+    "B": 18266,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_13",
+    "E": 22,
+    "B": 18266,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_13",
+    "E": 22,
+    "B": 18266,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_13",
+    "E": 22,
+    "B": 18266,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 14,
+    "plain": 14
+  },
+  {
+    "name": "random_13",
+    "E": 22,
+    "B": 41198,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      608,
+      608,
+      608,
+      608,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 794,
+    "plain": 828
+  },
+  {
+    "name": "random_13",
+    "E": 22,
+    "B": 41198,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1013,
+    "plain": 1017
+  },
+  {
+    "name": "random_13",
+    "E": 22,
+    "B": 41198,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      608,
+      608,
+      608,
+      608,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 891,
+    "plain": 935
+  },
+  {
+    "name": "random_13",
+    "E": 22,
+    "B": 41198,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1374,
+    "plain": 1374
+  },
+  {
+    "name": "random_13",
+    "E": 22,
+    "B": 41198,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      592,
+      592,
+      592,
+      592,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 687,
+    "plain": 718
+  },
+  {
+    "name": "random_13",
+    "E": 22,
+    "B": 41198,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      624,
+      624,
+      624,
+      624,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 992,
+    "plain": 948
+  },
+  {
+    "name": "random_15",
+    "E": 17,
+    "B": 18266,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 633,
+    "plain": 634
+  },
+  {
+    "name": "random_15",
+    "E": 17,
+    "B": 18266,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 581,
+    "plain": 582
+  },
+  {
+    "name": "random_15",
+    "E": 17,
+    "B": 18266,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 23,
+    "plain": 23
+  },
+  {
+    "name": "random_15",
+    "E": 17,
+    "B": 18266,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 23,
+    "plain": 23
+  },
+  {
+    "name": "random_15",
+    "E": 17,
+    "B": 18266,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 21,
+    "plain": 21
+  },
+  {
+    "name": "random_15",
+    "E": 17,
+    "B": 18266,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 21,
+    "plain": 21
+  },
+  {
+    "name": "random_15",
+    "E": 17,
+    "B": 44620,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1514,
+    "plain": 1520
+  },
+  {
+    "name": "random_15",
+    "E": 17,
+    "B": 44620,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1398,
+    "plain": 1402
+  },
+  {
+    "name": "random_15",
+    "E": 17,
+    "B": 44620,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1675,
+    "plain": 1681
+  },
+  {
+    "name": "random_15",
+    "E": 17,
+    "B": 44620,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 2010,
+    "plain": 2013
+  },
+  {
+    "name": "random_15",
+    "E": 17,
+    "B": 44620,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1590,
+    "plain": 1596
+  },
+  {
+    "name": "random_15",
+    "E": 17,
+    "B": 44620,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 1917,
+    "plain": 1920
+  },
+  {
+    "name": "random_15",
+    "E": 26,
+    "B": 18266,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 633,
+    "plain": 634
+  },
+  {
+    "name": "random_15",
+    "E": 26,
+    "B": 18266,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 581,
+    "plain": 582
+  },
+  {
+    "name": "random_15",
+    "E": 26,
+    "B": 18266,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 23,
+    "plain": 23
+  },
+  {
+    "name": "random_15",
+    "E": 26,
+    "B": 18266,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 23,
+    "plain": 23
+  },
+  {
+    "name": "random_15",
+    "E": 26,
+    "B": 18266,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 21,
+    "plain": 21
+  },
+  {
+    "name": "random_15",
+    "E": 26,
+    "B": 18266,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      160,
+      160,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 21,
+    "plain": 21
+  },
+  {
+    "name": "random_15",
+    "E": 26,
+    "B": 44620,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 3270,
+    "plain": 3270
+  },
+  {
+    "name": "random_15",
+    "E": 26,
+    "B": 44620,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 3090,
+    "plain": 3090
+  },
+  {
+    "name": "random_15",
+    "E": 26,
+    "B": 44620,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 3333,
+    "plain": 3317
+  },
+  {
+    "name": "random_15",
+    "E": 26,
+    "B": 44620,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 4091,
+    "plain": 4075
+  },
+  {
+    "name": "random_15",
+    "E": 26,
+    "B": 44620,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 2332,
+    "plain": 2341
+  },
+  {
+    "name": "random_15",
+    "E": 26,
+    "B": 44620,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "guarantee": 4,
+    "compressed": 2932,
+    "plain": 2939
+  },
+  {
+    "name": "random_16",
+    "E": 11,
+    "B": 21488,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      204,
+      204,
+      204,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 176,
+    "plain": 176
+  },
+  {
+    "name": "random_16",
+    "E": 11,
+    "B": 21488,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      207,
+      207,
+      207,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 191,
+    "plain": 191
+  },
+  {
+    "name": "random_16",
+    "E": 11,
+    "B": 21488,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 100,
+    "plain": 98
+  },
+  {
+    "name": "random_16",
+    "E": 11,
+    "B": 21488,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 126,
+    "plain": 124
+  },
+  {
+    "name": "random_16",
+    "E": 11,
+    "B": 21488,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 20,
+    "plain": 20
+  },
+  {
+    "name": "random_16",
+    "E": 11,
+    "B": 21488,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 20,
+    "plain": 20
+  },
+  {
+    "name": "random_16",
+    "E": 11,
+    "B": 35865,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 348,
+    "plain": 348
+  },
+  {
+    "name": "random_16",
+    "E": 11,
+    "B": 35865,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 372,
+    "plain": 372
+  },
+  {
+    "name": "random_16",
+    "E": 11,
+    "B": 35865,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      228,
+      228,
+      228,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 290,
+    "plain": 284
+  },
+  {
+    "name": "random_16",
+    "E": 11,
+    "B": 35865,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      234,
+      234,
+      234,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 387,
+    "plain": 383
+  },
+  {
+    "name": "random_16",
+    "E": 11,
+    "B": 35865,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      197,
+      197,
+      197,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 198,
+    "plain": 198
+  },
+  {
+    "name": "random_16",
+    "E": 11,
+    "B": 35865,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      204,
+      204,
+      204,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 286,
+    "plain": 285
+  },
+  {
+    "name": "random_16",
+    "E": 17,
+    "B": 21488,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      240,
+      240,
+      240,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 249,
+    "plain": 265
+  },
+  {
+    "name": "random_16",
+    "E": 17,
+    "B": 21488,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      258,
+      258,
+      258,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 293,
+    "plain": 292
+  },
+  {
+    "name": "random_16",
+    "E": 17,
+    "B": 21488,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 107,
+    "plain": 104
+  },
+  {
+    "name": "random_16",
+    "E": 17,
+    "B": 21488,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      192,
+      192,
+      192,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 133,
+    "plain": 130
+  },
+  {
+    "name": "random_16",
+    "E": 17,
+    "B": 21488,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 20,
+    "plain": 20
+  },
+  {
+    "name": "random_16",
+    "E": 17,
+    "B": 21488,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 20,
+    "plain": 20
+  },
+  {
+    "name": "random_16",
+    "E": 17,
+    "B": 35865,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 497,
+    "plain": 511
+  },
+  {
+    "name": "random_16",
+    "E": 17,
+    "B": 35865,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 597,
+    "plain": 601
+  },
+  {
+    "name": "random_16",
+    "E": 17,
+    "B": 35865,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      259,
+      259,
+      259,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 439,
+    "plain": 452
+  },
+  {
+    "name": "random_16",
+    "E": 17,
+    "B": 35865,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      275,
+      275,
+      275,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 648,
+    "plain": 628
+  },
+  {
+    "name": "random_16",
+    "E": 17,
+    "B": 35865,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      213,
+      213,
+      213,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 274,
+    "plain": 278
+  },
+  {
+    "name": "random_16",
+    "E": 17,
+    "B": 35865,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      232,
+      232,
+      232,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 419,
+    "plain": 407
+  },
+  {
+    "name": "random_18",
+    "E": 12,
+    "B": 17466,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      246,
+      246,
+      246,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 231,
+    "plain": 239
+  },
+  {
+    "name": "random_18",
+    "E": 12,
+    "B": 17466,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      264,
+      264,
+      264,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 259,
+    "plain": 257
+  },
+  {
+    "name": "random_18",
+    "E": 12,
+    "B": 17466,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_18",
+    "E": 12,
+    "B": 17466,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_18",
+    "E": 12,
+    "B": 17466,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      76,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 16,
+    "plain": 14
+  },
+  {
+    "name": "random_18",
+    "E": 12,
+    "B": 17466,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      76,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 16,
+    "plain": 14
+  },
+  {
+    "name": "random_18",
+    "E": 12,
+    "B": 33465,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      260,
+      260,
+      260,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 393,
+    "plain": 419
+  },
+  {
+    "name": "random_18",
+    "E": 12,
+    "B": 33465,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      281,
+      281,
+      281,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 507,
+    "plain": 461
+  },
+  {
+    "name": "random_18",
+    "E": 12,
+    "B": 33465,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      254,
+      254,
+      254,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 438,
+    "plain": 460
+  },
+  {
+    "name": "random_18",
+    "E": 12,
+    "B": 33465,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      275,
+      275,
+      275,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 621,
+    "plain": 613
+  },
+  {
+    "name": "random_18",
+    "E": 12,
+    "B": 33465,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      219,
+      219,
+      219,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 318,
+    "plain": 322
+  },
+  {
+    "name": "random_18",
+    "E": 12,
+    "B": 33465,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      238,
+      238,
+      238,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 475,
+    "plain": 466
+  },
+  {
+    "name": "random_18",
+    "E": 16,
+    "B": 17466,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 307,
+    "plain": 307
+  },
+  {
+    "name": "random_18",
+    "E": 16,
+    "B": 17466,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 321,
+    "plain": 321
+  },
+  {
+    "name": "random_18",
+    "E": 16,
+    "B": 17466,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_18",
+    "E": 16,
+    "B": 17466,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      96,
+      96,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 18,
+    "plain": 18
+  },
+  {
+    "name": "random_18",
+    "E": 16,
+    "B": 17466,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      76,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 16,
+    "plain": 14
+  },
+  {
+    "name": "random_18",
+    "E": 16,
+    "B": 17466,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      76,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 16,
+    "plain": 14
+  },
+  {
+    "name": "random_18",
+    "E": 16,
+    "B": 33465,
+    "T": 3,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 621,
+    "plain": 643
+  },
+  {
+    "name": "random_18",
+    "E": 16,
+    "B": 33465,
+    "T": 3,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 732,
+    "plain": 732
+  },
+  {
+    "name": "random_18",
+    "E": 16,
+    "B": 33465,
+    "T": 3,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 664,
+    "plain": 669
+  },
+  {
+    "name": "random_18",
+    "E": 16,
+    "B": 33465,
+    "T": 3,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      288,
+      288,
+      288,
+      288
+    ],
+    "guarantee": 3,
+    "compressed": 874,
+    "plain": 879
+  },
+  {
+    "name": "random_18",
+    "E": 16,
+    "B": 33465,
+    "T": 3,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 96,
+    "values": [
+      252,
+      252,
+      252,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 367,
+    "plain": 361
+  },
+  {
+    "name": "random_18",
+    "E": 16,
+    "B": 33465,
+    "T": 3,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 96,
+    "values": [
+      252,
+      252,
+      252,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 531,
+    "plain": 520
+  },
+  {
+    "name": "random_19",
+    "E": 18,
+    "B": 27510,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      603,
+      603,
+      603,
+      603,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 396,
+    "plain": 437
+  },
+  {
+    "name": "random_19",
+    "E": 18,
+    "B": 27510,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      631,
+      631,
+      631,
+      631,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 454,
+    "plain": 455
+  },
+  {
+    "name": "random_19",
+    "E": 18,
+    "B": 27510,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      363,
+      363,
+      363,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 92,
+    "plain": 87
+  },
+  {
+    "name": "random_19",
+    "E": 18,
+    "B": 27510,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      363,
+      363,
+      363,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 117,
+    "plain": 111
+  },
+  {
+    "name": "random_19",
+    "E": 18,
+    "B": 27510,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      284,
+      284,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 39,
+    "plain": 37
+  },
+  {
+    "name": "random_19",
+    "E": 18,
+    "B": 27510,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      288,
+      288,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 49,
+    "plain": 47
+  },
+  {
+    "name": "random_19",
+    "E": 18,
+    "B": 44798,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      603,
+      603,
+      603,
+      603,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 492,
+    "plain": 551
+  },
+  {
+    "name": "random_19",
+    "E": 18,
+    "B": 44798,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      631,
+      631,
+      631,
+      631,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 570,
+    "plain": 574
+  },
+  {
+    "name": "random_19",
+    "E": 18,
+    "B": 44798,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      603,
+      603,
+      603,
+      603,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 492,
+    "plain": 552
+  },
+  {
+    "name": "random_19",
+    "E": 18,
+    "B": 44798,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      631,
+      631,
+      631,
+      631,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 727,
+    "plain": 721
+  },
+  {
+    "name": "random_19",
+    "E": 18,
+    "B": 44798,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      511,
+      511,
+      511,
+      511,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 311,
+    "plain": 313
+  },
+  {
+    "name": "random_19",
+    "E": 18,
+    "B": 44798,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      539,
+      539,
+      539,
+      539,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 428,
+    "plain": 425
+  },
+  {
+    "name": "random_19",
+    "E": 20,
+    "B": 27510,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      603,
+      603,
+      603,
+      603,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 396,
+    "plain": 437
+  },
+  {
+    "name": "random_19",
+    "E": 20,
+    "B": 27510,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      631,
+      631,
+      631,
+      631,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 454,
+    "plain": 455
+  },
+  {
+    "name": "random_19",
+    "E": 20,
+    "B": 27510,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      363,
+      363,
+      363,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 92,
+    "plain": 87
+  },
+  {
+    "name": "random_19",
+    "E": 20,
+    "B": 27510,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      363,
+      363,
+      363,
+      null,
+      null
+    ],
+    "guarantee": 2,
+    "compressed": 117,
+    "plain": 111
+  },
+  {
+    "name": "random_19",
+    "E": 20,
+    "B": 27510,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      284,
+      284,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 39,
+    "plain": 37
+  },
+  {
+    "name": "random_19",
+    "E": 20,
+    "B": 27510,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      288,
+      288,
+      null,
+      null,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 49,
+    "plain": 47
+  },
+  {
+    "name": "random_19",
+    "E": 20,
+    "B": 44798,
+    "T": 4,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      603,
+      603,
+      603,
+      603,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 508,
+    "plain": 571
+  },
+  {
+    "name": "random_19",
+    "E": 20,
+    "B": 44798,
+    "T": 4,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      631,
+      631,
+      631,
+      631,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 594,
+    "plain": 599
+  },
+  {
+    "name": "random_19",
+    "E": 20,
+    "B": 44798,
+    "T": 4,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      603,
+      603,
+      603,
+      603,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 492,
+    "plain": 552
+  },
+  {
+    "name": "random_19",
+    "E": 20,
+    "B": 44798,
+    "T": 4,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      631,
+      631,
+      631,
+      631,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 727,
+    "plain": 721
+  },
+  {
+    "name": "random_19",
+    "E": 20,
+    "B": 44798,
+    "T": 4,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 160,
+    "values": [
+      511,
+      511,
+      511,
+      511,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 311,
+    "plain": 313
+  },
+  {
+    "name": "random_19",
+    "E": 20,
+    "B": 44798,
+    "T": 4,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 160,
+    "values": [
+      539,
+      539,
+      539,
+      539,
+      null
+    ],
+    "guarantee": 3,
+    "compressed": 428,
+    "plain": 425
+  },
+  {
+    "name": "renew_early",
+    "E": 4,
+    "B": 8533,
+    "T": 2,
+    "fee": 0,
+    "mode": "strict",
+    "pairs": 12,
+    "values": [
+      24,
+      24,
+      24
+    ],
+    "guarantee": 2,
+    "compressed": 27,
+    "plain": 27
+  },
+  {
+    "name": "renew_early",
+    "E": 4,
+    "B": 8533,
+    "T": 2,
+    "fee": 0,
+    "mode": "window",
+    "pairs": 12,
+    "values": [
+      24,
+      24,
+      24
+    ],
+    "guarantee": 2,
+    "compressed": 27,
+    "plain": 27
+  },
+  {
+    "name": "renew_early",
+    "E": 4,
+    "B": 8533,
+    "T": 2,
+    "fee": 3339,
+    "mode": "strict",
+    "pairs": 12,
+    "values": [
+      12,
+      12,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 13,
+    "plain": 12
+  },
+  {
+    "name": "renew_early",
+    "E": 4,
+    "B": 8533,
+    "T": 2,
+    "fee": 3339,
+    "mode": "window",
+    "pairs": 12,
+    "values": [
+      12,
+      12,
+      null
+    ],
+    "guarantee": 1,
+    "compressed": 13,
+    "plain": 12
+  },
+  {
+    "name": "renew_early",
+    "E": 4,
+    "B": 8533,
+    "T": 2,
+    "fee": 4657,
+    "mode": "strict",
+    "pairs": 12,
+    "values": [
+      0,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 3,
+    "plain": 3
+  },
+  {
+    "name": "renew_early",
+    "E": 4,
+    "B": 8533,
+    "T": 2,
+    "fee": 4657,
+    "mode": "window",
+    "pairs": 12,
+    "values": [
+      0,
+      null,
+      null
+    ],
+    "guarantee": 0,
+    "compressed": 3,
+    "plain": 3
+  }
+]

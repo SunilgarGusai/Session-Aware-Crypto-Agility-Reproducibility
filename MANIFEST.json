@@ -1,0 +1,14 @@
+{
+  ".gitignore": "18bc3ae74fd446c9d6f311a129e4f95aba146f10432f0ccbd8dc1543753dd36c",
+  "availability.py": "203fa92576574ee45694e42ada2bcd3e413e1fc09c2e464d65f0fbbc9584a536",
+  "data/baseline_objectives.json": "027d66875ab53c4a651a2c3e6f143d7a53dba6d014838cbdcd81c031a5f7dab4",
+  "data/envelope_rows.json": "83ea4b34b5fb0a3affff650019ac3b03e4228b61565af8b138186d691a29c162",
+  "data/envelope_summary.json": "b7cb55b7057407f5424c55d2e8c9ea14a26a1b538481c17436ab23265b18c9e9",
+  "data/workload_instances.json": "bcef17b7d333482b40afa99b980b2efe6f7db3e185e589446fb17aea97e17634",
+  "docs/banner.svg": "3c0909ae084c1a12252777940579810f84a534fa35dbd5721f567e675c144465",
+  "integrated.py": "f2bf346f0d733544cb6c0ccfbbf5538cd5ee6f23bcaa9b96e020de245b15811c",
+  "README.md": "5a90af1439ae2bede5652a69e91cea25b19168ed4ad0e884749fe8e4d1714be2",
+  "reproduce.py": "1fd570ed638a1eaf12193ce7aa56a5c1939ccbb2856453ba0cd3050e811f5c70",
+  "requirements.txt": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+  "verify_envelope.py": "526266abd37e04516303d202c821209625efc70c1f193c2862a770533536e17e"
+}

@@ -1,0 +1,9 @@
+{
+  "cases": 438,
+  "threshold_entries": 1914,
+  "old_states": 205984,
+  "new_states": 204703,
+  "strict_state_reduction": 87,
+  "additional_cases": 60,
+  "seconds": 4.676459599999362
+}
